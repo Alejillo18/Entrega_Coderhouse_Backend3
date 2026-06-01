@@ -96,9 +96,10 @@ Listening on 8080
 ## Logs de Inicio Exitoso del Contenedor Docker
 
 _docker logs backend-adoptme_
-
+```
 ◇ injected env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
 (node:1) [MONGOOSE] DeprecationWarning: Mongoose: the `strictQuery` option will be switched back to `false` by default in Mongoose 7. Use `mongoose.set('strictQuery', false);` if you want to prepare for this change. Or use `mongoose.set('strictQuery', true);` to suppress this warning.
 (Use `node --trace-deprecation ...` to show where the warning was created)
 
-_Listening on 8080_
+Listening on 8080
+```
