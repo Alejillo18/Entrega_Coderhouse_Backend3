@@ -65,6 +65,7 @@ docker run -d -p 8080:8080 --env-file .env --name backend-adoptme alejillo18/ado
 
 _npm run test_
 
+```
 > plantilladocumentacion@1.0.0 test
 > mocha test/**/*.test.js --timeout 10000
 
@@ -87,7 +88,7 @@ Listening on 8080
 
   6 passing (1s)
 
-
+```
 
 -----------------------------------------------------------------------------------------
 
