@@ -14,7 +14,7 @@
 Antes de proceder con la instalación o ejecución, asegúrese de contar con las siguientes herramientas instaladas en su máquina local:
 * **Node.js** (v18.0.0 o superior)
 * **Docker Desktop** activo
-* Archivo `.env` en la raíz del proyecto configurado con las variables de entorno necesarias (ej. `MONGO_URL`).
+* Archivo `.env` en la raíz del proyecto configurado con las variables de entorno necesarias (`MONGO_URL`).
 
 ---
 
