@@ -24,6 +24,13 @@ descargar el código fuente e interactuar con el entorno de desarrollo local, pa
 
 ### 1. Instalación de dependencias
 Clone el repositorio, diríjase a la carpeta raíz y ejecute:
+
+#### clonar repo:
+
+```
+git clone https://github.com/Alejillo18/Entrega_Coderhouse_Backend3.git
+```
+#### instalar dependencias:
 ```
 npm install
 ```
